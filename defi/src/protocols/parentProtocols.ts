@@ -8479,6 +8479,7 @@ const parentProtocols: IParentProtocol[] = [
     twitter: "cypher_ethereum",
   },
   {
+<<<<<<< HEAD
     id: "parent#valantis",
     name: "Valantis",
     url: "https://www.valantis.xyz",
@@ -8523,6 +8524,19 @@ const parentProtocols: IParentProtocol[] = [
     cmcId: null,
     chains: [],
     twitter: "MondayTrade_",
+=======
+    id: "parent#nado",
+    name: "Nado",
+    url: "https://nado.xyz",
+    description:
+      "Nado is a vertically-integrated decentralized perpetuals exchange with an off-chain sequencer and on-chain settlement. The platform features perpetual futures trading powered by the NLP (Nado Liquidity Provider) vault for orderbook liquidity.",
+    logo: `${baseIconsUrl}/nado.jpg`,
+    gecko_id: null,
+    cmcId: null,
+    chains: [],
+    twitter: "nadohq",
+    github: ["nadohq"],
+>>>>>>> 7a10cc0d1 (support nado)
   },
 ];
 

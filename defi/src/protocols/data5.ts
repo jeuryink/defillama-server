@@ -4390,5 +4390,37 @@ const data5: Protocol[] = [
       dexs: "monday-trade-spot",
     },
   },
+  {
+    id: "7077",
+    name: "Nado (Private Alpha)",
+    address: null,
+    symbol: "-",
+    url: "https://app.nado.xyz",
+    description:
+      "Nado is a vertically-integrated decentralized exchange for spot and perpetual futures, featuring an off-chain sequencer and on-chain settlement on Ink. The platform delivers a high-performance CLOB experience where trades execute in milliseconds, with deep liquidity powered in part by the NLP (Nado Liquidity Provider) vault.",
+    chain: "Ink",
+    logo: `${baseIconsUrl}/nado.jpg`,
+    audits: "0",
+    audit_note: null,
+    gecko_id: null,
+    cmcId: null,
+    category: "Derivatives",
+    chains: ["Ink"],
+    oraclesBreakdown: [
+      {
+        name: "Chaos Oracle",
+        type: "Primary",
+        proof: ["https://docs.nado.xyz/oracles"]
+      }
+    ],
+    forkedFromIds: [],
+    module: "nado/index.js",
+    twitter: "nadohq",
+    listedAt: 1731715200,
+    dimensions: {
+      fees: "nado",
+      derivatives: "nado"
+    }
+  },
 ];
 export default data5;
